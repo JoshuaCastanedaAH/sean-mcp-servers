@@ -1,0 +1,12 @@
+{
+  "name": "microsoft-dataverse",
+  "description": "Dataverse entities, agent records, connectors, and Power Platform configuration",
+  "version": "1.0.0",
+  "author": {
+    "name": "mySMB AI Studio",
+    "url": "https://github.com/JoshuaCastanedaAH"
+  },
+  "repository": "https://github.com/JoshuaCastanedaAH/sean-mcp-servers",
+  "license": "MIT",
+  "keywords": ["microsoft", "dataverse", "power-platform", "dynamics"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "microsoft-sharepoint",
+  "description": "SharePoint & OneDrive file management, sites, drives, and attachment operations via Graph API",
+  "version": "1.0.0",
+  "author": {
+    "name": "mySMB AI Studio",
+    "url": "https://github.com/JoshuaCastanedaAH"
+  },
+  "repository": "https://github.com/JoshuaCastanedaAH/sean-mcp-servers",
+  "license": "MIT",
+  "keywords": ["microsoft", "sharepoint", "onedrive", "graph-api", "files"]
+}

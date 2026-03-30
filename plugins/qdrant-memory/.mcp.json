@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "mcp-memory": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/dist/index.js"],
+      "env": {
+        "QDRANT_URL": "${QDRANT_URL}",
+        "QDRANT_API_KEY": "${QDRANT_API_KEY}",
+        "EMBEDDING_API_URL": "${EMBEDDING_API_URL}"
+      }
+    }
+  }
+}

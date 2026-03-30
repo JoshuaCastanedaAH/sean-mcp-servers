@@ -1,0 +1,12 @@
+{
+  "name": "qdrant-memory",
+  "description": "Semantic long-term memory storage and search using Qdrant vector database",
+  "version": "1.0.0",
+  "author": {
+    "name": "mySMB AI Studio",
+    "url": "https://github.com/JoshuaCastanedaAH"
+  },
+  "repository": "https://github.com/JoshuaCastanedaAH/sean-mcp-servers",
+  "license": "MIT",
+  "keywords": ["qdrant", "memory", "vectors", "semantic-search", "embeddings"]
+}

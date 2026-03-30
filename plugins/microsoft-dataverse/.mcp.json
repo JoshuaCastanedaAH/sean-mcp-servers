@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "mcp-dataverse": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/dist/index.js"],
+      "env": {
+        "DATAVERSE_CLIENT_ID": "${DATAVERSE_CLIENT_ID}",
+        "DATAVERSE_CLIENT_SECRET": "${DATAVERSE_CLIENT_SECRET}",
+        "DATAVERSE_TENANT_ID": "${DATAVERSE_TENANT_ID}",
+        "DATAVERSE_ENVIRONMENT_URL": "${DATAVERSE_ENVIRONMENT_URL}",
+        "AISTUDIO_CONFIGURATION_ID": "${AISTUDIO_CONFIGURATION_ID}",
+        "AISTUDIO_CONNECTION_REFERENCES_SOLUTION_ID": "${AISTUDIO_CONNECTION_REFERENCES_SOLUTION_ID}"
+      }
+    }
+  }
+}

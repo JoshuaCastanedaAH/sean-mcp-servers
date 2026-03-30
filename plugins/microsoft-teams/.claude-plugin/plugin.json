@@ -1,0 +1,12 @@
+{
+  "name": "microsoft-teams",
+  "description": "Microsoft Teams messaging, meetings, channels, polls, and user management via Graph API",
+  "version": "1.0.0",
+  "author": {
+    "name": "mySMB AI Studio",
+    "url": "https://github.com/JoshuaCastanedaAH"
+  },
+  "repository": "https://github.com/JoshuaCastanedaAH/sean-mcp-servers",
+  "license": "MIT",
+  "keywords": ["microsoft", "teams", "graph-api", "messaging", "meetings", "channels"]
+}

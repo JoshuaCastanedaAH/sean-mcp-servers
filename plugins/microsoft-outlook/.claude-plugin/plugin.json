@@ -1,0 +1,12 @@
+{
+  "name": "microsoft-outlook",
+  "description": "Outlook email management — send, read, reply, draft, search, and organize via Graph API",
+  "version": "1.0.0",
+  "author": {
+    "name": "mySMB AI Studio",
+    "url": "https://github.com/JoshuaCastanedaAH"
+  },
+  "repository": "https://github.com/JoshuaCastanedaAH/sean-mcp-servers",
+  "license": "MIT",
+  "keywords": ["microsoft", "outlook", "email", "graph-api", "mail"]
+}

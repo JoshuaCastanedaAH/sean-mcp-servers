@@ -1,0 +1,58 @@
+{
+  "name": "sean-mcp-servers",
+  "description": "MCP servers for Microsoft 365, Azure DevOps, Dataverse, and Qdrant — 99 tools as Claude Code plugins",
+  "owner": {
+    "name": "mySMB AI Studio",
+    "email": "sean.baker@mysmb.com"
+  },
+  "plugins": [
+    {
+      "name": "microsoft-teams",
+      "description": "Microsoft Teams — chats, channels, meetings, polls, presence (21 tools)",
+      "version": "1.0.0",
+      "source": "./plugins/microsoft-teams",
+      "category": "integration",
+      "keywords": ["microsoft", "teams", "graph-api", "messaging"]
+    },
+    {
+      "name": "microsoft-outlook",
+      "description": "Outlook Mail — send, read, search, drafts, folders (15 tools)",
+      "version": "1.0.0",
+      "source": "./plugins/microsoft-outlook",
+      "category": "integration",
+      "keywords": ["microsoft", "outlook", "email", "graph-api"]
+    },
+    {
+      "name": "microsoft-sharepoint",
+      "description": "SharePoint & OneDrive — files, sites, drives, attachments (12 tools)",
+      "version": "1.0.0",
+      "source": "./plugins/microsoft-sharepoint",
+      "category": "integration",
+      "keywords": ["microsoft", "sharepoint", "onedrive", "files"]
+    },
+    {
+      "name": "azure-devops",
+      "description": "Azure DevOps — work items, repos, PRs, pipelines, wikis (35 tools)",
+      "version": "1.0.0",
+      "source": "./plugins/azure-devops",
+      "category": "development",
+      "keywords": ["azure", "devops", "work-items", "pipelines"]
+    },
+    {
+      "name": "microsoft-dataverse",
+      "description": "Dataverse — entities, agents, connectors, document locations (14 tools)",
+      "version": "1.0.0",
+      "source": "./plugins/microsoft-dataverse",
+      "category": "integration",
+      "keywords": ["microsoft", "dataverse", "power-platform"]
+    },
+    {
+      "name": "qdrant-memory",
+      "description": "Qdrant vector memory — semantic store and search (2 tools)",
+      "version": "1.0.0",
+      "source": "./plugins/qdrant-memory",
+      "category": "productivity",
+      "keywords": ["qdrant", "memory", "vectors", "semantic-search"]
+    }
+  ]
+}

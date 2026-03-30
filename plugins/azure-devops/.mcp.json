@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mcp-azure-devops": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/dist/index.js"],
+      "env": {
+        "DEVOPS_ORG_URL": "${DEVOPS_ORG_URL}",
+        "DEVOPS_PAT": "${DEVOPS_PAT}"
+      }
+    }
+  }
+}
